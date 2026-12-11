@@ -66,15 +66,14 @@
 
 API for running large language models locally.
 
-**Areas:** LLM · Ollama · Artificial Intelligence · Models
+**Areas:** LLM · Ollama · Artificial Intelligence · Models · AI models · Open models · Privacy - LLM - Ollama - Artificial Intelligence - Models
 
 ## Ollama on APIs.io
 
 Everything profiled for Ollama is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ollama/](https://apis.io/providers/ollama/)** — or go straight to one of the APIs or properties below.
 
-### APIs (14)
+### APIs (26)
 
-- [Ollama System One Decision API](https://apis.io/apis/ollama/ollama-systemone-decision-api/) — Ollama's /v1/systemone endpoint (v0.35.0+) for decision models such as Nimble, Tev1, Clef and Clef Flash, returning choices, probabilities and scores…
 - [Ollama OpenAI Compatibility API](https://apis.io/apis/ollama/ollama-openai-compatibility-api/) — Ollama provides compatibility with parts of the OpenAI API, allowing existing applications built for OpenAI to connect to locally-running models through…
 - [Ollama Anthropic Compatibility API](https://apis.io/apis/ollama/ollama-anthropic-compatibility-api/) — Ollama provides compatibility with the Anthropic Messages API, enabling tools like Claude Code to work with locally-running open-source models. Supports…
 - [Ollama Cloud API](https://apis.io/apis/ollama/ollama-cloud-api/) — Ollama Cloud provides cloud-hosted inference for large language models, giving access to larger models and faster responses without requiring a powerful…
@@ -88,6 +87,19 @@ Everything profiled for Ollama is published on APIs.io rather than in this repos
 - [Ollama Responses API](https://apis.io/apis/ollama/ollama-responses-api/) — Generate structured responses with optional reasoning using the OpenAI-compatible Responses API.
 - [Ollama Running Models API](https://apis.io/apis/ollama/ollama-running-models-api/) — View models currently loaded in memory and their resource usage.
 - [Ollama Version API](https://apis.io/apis/ollama/ollama-version-api/) — Retrieve the Ollama server version.
+- [Ollama Decision Models API](https://apis.io/apis/ollama/ollama-decision-models-api/) — The Decision Models API from Ollama, for decision models.
+- [Ollama Balance API](https://apis.io/apis/ollama/ollama-balance-api/) — The Balance API from Ollama, for balance.
+- [Ollama Copy API](https://apis.io/apis/ollama/ollama-copy-api/) — The Copy API from Ollama, for copy.
+- [Ollama Create API](https://apis.io/apis/ollama/ollama-create-api/) — The Create API from Ollama, for create.
+- [Ollama Delete API](https://apis.io/apis/ollama/ollama-delete-api/) — The Delete API from Ollama, for delete.
+- [Ollama Embed API](https://apis.io/apis/ollama/ollama-embed-api/) — The Embed API from Ollama, for embed.
+- [Ollama Ps API](https://apis.io/apis/ollama/ollama-ps-api/) — The Ps API from Ollama, for ps.
+- [Ollama Pull API](https://apis.io/apis/ollama/ollama-pull-api/) — The Pull API from Ollama, for pull.
+- [Ollama Push API](https://apis.io/apis/ollama/ollama-push-api/) — The Push API from Ollama, for push.
+- [Ollama Show API](https://apis.io/apis/ollama/ollama-show-api/) — The Show API from Ollama, for show.
+- [Ollama Systemone API](https://apis.io/apis/ollama/ollama-systemone-api/) — The Systemone API from Ollama, for systemone.
+- [Ollama Tags API](https://apis.io/apis/ollama/ollama-tags-api/) — The Tags API from Ollama, for tags.
+- [Ollama Usage API](https://apis.io/apis/ollama/ollama-usage-api/) — The Usage API from Ollama, for usage.
 
 ### Published properties
 
@@ -98,6 +110,43 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Ollama Agentic Access](https://apis.io/agentic-access/ollama/ollama-agentic-access/)
+
+#### JSON Schema (29)
+
+The data models the API reads and writes.
+
+- [ChatCompletionRequest](https://apis.io/schemas/ollama/ollama-chat-completion-request/)
+- [ChatCompletionResponse](https://apis.io/schemas/ollama/ollama-chat-completion-response/)
+- [ChatCompletionStreamResponse](https://apis.io/schemas/ollama/ollama-chat-completion-stream-response/)
+- [ChatRequest](https://apis.io/schemas/ollama/ollama-chat-request/)
+- [ChatResponse](https://apis.io/schemas/ollama/ollama-chat-response/)
+- [CompletionRequest](https://apis.io/schemas/ollama/ollama-completion-request/)
+- [CompletionResponse](https://apis.io/schemas/ollama/ollama-completion-response/)
+- [CompletionStreamResponse](https://apis.io/schemas/ollama/ollama-completion-stream-response/)
+- [CreateRequest](https://apis.io/schemas/ollama/ollama-create-request/)
+- [EmbedRequest](https://apis.io/schemas/ollama/ollama-embed-request/)
+- [EmbedResponse](https://apis.io/schemas/ollama/ollama-embed-response/)
+- [EmbeddingRequest](https://apis.io/schemas/ollama/ollama-embedding-request/)
+- [EmbeddingResponse](https://apis.io/schemas/ollama/ollama-embedding-response/)
+- [GenerateRequest](https://apis.io/schemas/ollama/ollama-generate-request/)
+- [GenerateResponse](https://apis.io/schemas/ollama/ollama-generate-response/)
+- [ImageGenerationRequest](https://apis.io/schemas/ollama/ollama-image-generation-request/)
+- [ImageGenerationResponse](https://apis.io/schemas/ollama/ollama-image-generation-response/)
+- [ModelObject](https://apis.io/schemas/ollama/ollama-model-object/)
+- [PsResponse](https://apis.io/schemas/ollama/ollama-ps-response/)
+- [PullRequest](https://apis.io/schemas/ollama/ollama-pull-request/)
+- [PushRequest](https://apis.io/schemas/ollama/ollama-push-request/)
+- [ResponseObject](https://apis.io/schemas/ollama/ollama-response-object/)
+- [ResponseRequest](https://apis.io/schemas/ollama/ollama-response-request/)
+- [ResponseStreamEvent](https://apis.io/schemas/ollama/ollama-response-stream-event/)
+- [ShowResponse](https://apis.io/schemas/ollama/ollama-show-response/)
+- …and 4 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ollama Context](https://apis.io/jsonld/ollama/ollama-context/)
 
 #### Collections (13)
 
@@ -116,6 +165,27 @@ Postman and Open Collection request collections.
 - [Ollama Blobs Responses API](https://apis.io/collections/ollama/open-ollama-responses-api/)
 - [Ollama Blobs Running Models API](https://apis.io/collections/ollama/open-ollama-running-models-api/)
 - [Ollama Blobs Version API](https://apis.io/collections/ollama/open-ollama-version-api/)
+
+#### Overlays (10)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Ollama Blobs Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-blobs-api-phrasing-overlay/)
+- [Ollama Chat Completions Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-chat-completions-api-phrasing-overlay/)
+- [Ollama Completions Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-completions-api-phrasing-overlay/)
+- [Ollama Embeddings Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-embeddings-api-phrasing-overlay/)
+- [Ollama Generate Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-generate-api-phrasing-overlay/)
+- [Ollama Images Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-images-api-phrasing-overlay/)
+- [Ollama Models Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-models-api-phrasing-overlay/)
+- [Ollama Responses Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-responses-api-phrasing-overlay/)
+- [Ollama Running Models Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-running-models-api-phrasing-overlay/)
+- [Ollama Version Api Phrasing Overlay](https://apis.io/overlays/ollama/ollama-version-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ollama API Rules](https://apis.io/rules/ollama/ollama-rules/)
 
 #### Security (2)
 
@@ -150,25 +220,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.ollama.com/)
 - [Getting started](https://docs.ollama.com/quickstart)
 - [Pricing](https://ollama.com/cloud)
+- [Support](https://ollama.com/support)
 - [Changelog](https://github.com/ollama/ollama/releases)
 - [Blog](https://ollama.ai/blog)
 - [Security](https://github.com/ollama/ollama/security)
+- [Terms of service](https://ollama.com/terms)
+- [Privacy policy](https://ollama.com/privacy)
 - [GitHub](https://github.com/ollama)
 
 ## API Evangelist rating
 
-**Kin Score 35.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 44.6 |
-| Contract quality | 41.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 39.5 |
+| Discoverability | 46.4 |
+| Contract quality | 48.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 31.6 |
+| Access clarity | 31.9 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 24.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -191,6 +264,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
 
